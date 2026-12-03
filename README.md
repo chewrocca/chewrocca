@@ -28,14 +28,6 @@ Organiser of **[Grafana &amp; Friends Austin](https://www.meetup.com/grafana-fri
 <img src="https://img.shields.io/badge/Terraform-181717?logo=terraform&logoColor=844FBA&style=flat-square" alt="Terraform">
 </p>
 
-### What I'm building
-
-**[bambu-sync](https://github.com/chewrocca/bambu-sync)**
-Prometheus exporter for the Bambu Lab Cloud API: print history, RFID filament inventory, MakerWorld favourites.
-
-**[Slay Rat](https://slayrat.com)**
-A subway rat with a rapier: you can't hurt people, only charm them. Vanilla JavaScript, no build step. The contribution graph below is her, [rendered](https://github.com/chewrocca/chewrocca/tree/main/github-slayrat) from the game's own sprite sheets and jump physics.
-
 ### Off the clock
 
 🖨️ &nbsp;3D printing &nbsp;·&nbsp; 🍳 &nbsp;cooking &nbsp;·&nbsp; 🎹 &nbsp;learning piano, slowly but surely.
